@@ -1,0 +1,21 @@
+Install Node and NPM
+Install Angular CLI - Angular Command Line Interface
+First Angluar app - Angluar setup
+
+
+node.js (recomended)
+node -v
+npm -v
+
+npm install -g @angular/cli
+
+Check angular cliq	
+ng version
+
+
+specific versoin install by comand and version
+npm install -g@angular/cli10.0.0
+
+
+multi versoin
+nvm command

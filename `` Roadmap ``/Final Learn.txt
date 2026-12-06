@@ -1,0 +1,66 @@
+data structure and algorithm
+
+CS subjecrt
+
+dmbs
+oops
+operating system
+computer networking
+
+
+geek for geeks
+cooding ninja
+
+
+
+project
+
+web
+machine
+app
+blockchain
+
+=== react front
+=== firebase backend
+
+
+practice
+codeforces,	codecefe
+
+
+
+How much coding to learn for palcements DSA
+
+Complete List of 375 Questions that you should do for Placements : bit.ly/DSASheet
+🔥Service based Companies:
+Language basics (Java/C++/Python)
+Arrays/2D Arrays
+Strings
+Searching & Sorting
+Linked List
+Stacks & Queues
+Trees/BST
+Basic Graphs
+
+🔥Product based Companies:
+Language basics (Java/C++/Python)
+Arrays/2D Arrays
+Strings
+Searching & Sorting
+Backtracking
+Linked List
+Stacks & Queues
+Trees/BST
+Graphs
+Dynamic Programming 
+Tries
+Segment Trees (basic)
+Bit Manipulation
+
+🔥 Complete C Course : https://bit.ly/FullTutorialC
+🔥 Java Placement Course(with DSA) : https://bit.ly/JavaPlaylistComplete
+🔥 C++ Placement Course (DSA) : https://bit.ly/CppPlaylistComplete
+🔥Telegram: https://t.me/+k4rdgTPwmm5kMGVl
+🔥Instagram: https://www.instagram.com/dhattarwala...
+
+My YouTube Gear 😉: https://docs.google.com/document/d/1p...
